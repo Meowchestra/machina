@@ -135,12 +135,12 @@ namespace Machina.FFXIV.Deucalion
         /// <summary>
         /// returns the expected Deucalion file name based on the Game Region
         /// </summary>
-        public static string DeucalionFileName => "deucalion-1.5.0.dll";
+        public static string DeucalionFileName => "deucalion-1.5.1.dll";
 
         /// <summary>
         /// Minimum version of Deucalion supported by Machina
         /// </summary>
-        public static Version DeucalionVersion => new Version(1, 5, 0);
+        public static Version DeucalionVersion => new Version(1, 5, 1);
 
         /// <summary>
         /// Stores the folder where Deucalion should be loaded from
@@ -148,7 +148,7 @@ namespace Machina.FFXIV.Deucalion
         /// </summary>
         public static string DeucalionPath { get; set; } = Environment.CurrentDirectory;
 
-        private static string _checksum => "7B-91-38-71-DB-DC-06-8C-DE-3D-6B-00-C7-86-8C-A7-AF-D7-19-08-17-28-DC-2E-2D-7C-93-69-36-5B-EB-6A"; // 1.5.0 (NIGHTLY CUSTOM BUILD - NO LOGS)
+        private static string _checksum => "82-1F-64-E7-C2-DA-84-AE-DA-AE-34-59-B1-9D-8A-79-B3-BB-B5-DA-D5-50-E9-AD-D5-78-F6-48-A6-71-FF-D7"; // 1.5.1 (CUSTOM NO LOGS)
 
         public static bool ValidateLibraryChecksum()
         {
